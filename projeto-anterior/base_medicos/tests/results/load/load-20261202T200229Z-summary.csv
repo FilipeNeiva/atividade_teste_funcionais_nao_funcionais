@@ -1,0 +1,2 @@
+﻿generated_at_utc,target_url,concurrent_users,requests_per_user,total_requests,successful_requests,failed_requests,duration_seconds,average_latency_ms,p95_latency_ms,max_latency_ms,throughput_requests_per_second,p95_limit_ms
+2026-12-02T20:02:29.456144+00:00,http://localhost:3000/api/medications,20,10,200,200,0,0.62,49.767,299.215,390.449,322.459,1000.0

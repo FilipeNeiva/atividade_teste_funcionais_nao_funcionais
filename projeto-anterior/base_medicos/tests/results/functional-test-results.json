@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-02T20:02:11.268919+00:00",
+  "baseUrl": "http://localhost:3000",
+  "summary": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "test": "test_prescription_flow.PrescriptionFlowTests.test_create_prescription_and_verify_persistence",
+      "status": "PASS",
+      "details": "",
+      "screenshots": [
+        "results/screenshots/test_create_prescription_and_verify_persistence.png",
+        "results/screenshots/test_create_prescription_and_verify_persistence_after_creation.png",
+        "results/screenshots/test_create_prescription_and_verify_persistence_after_reload.png"
+      ]
+    },
+    {
+      "test": "test_prescription_flow.PrescriptionFlowTests.test_empty_prescription_is_rejected",
+      "status": "PASS",
+      "details": "",
+      "screenshots": [
+        "results/screenshots/test_empty_prescription_is_rejected.png",
+        "results/screenshots/test_empty_prescription_is_rejected_after_validation.png"
+      ]
+    }
+  ]
+}
